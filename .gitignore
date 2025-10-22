@@ -11,9 +11,9 @@
 # Output of the go coverage tool
 *.out
 
-# Built binaries
-zigbee-cli
-demo
+# Built binaries in root
+/zigbee-cli
+/demo
 
 # Dependency directories
 vendor/
